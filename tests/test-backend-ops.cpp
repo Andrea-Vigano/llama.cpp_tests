@@ -6132,6 +6132,8 @@ int main(int argc, char ** argv) {
         }
     }
 
+    printf("Mode: %s\n\n", mode);
+
     // load and enumerate backends
     ggml_backend_load_all();
 

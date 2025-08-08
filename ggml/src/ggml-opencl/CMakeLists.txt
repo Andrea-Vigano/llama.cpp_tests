@@ -99,6 +99,7 @@ set(GGML_OPENCL_KERNELS
     softmax_f16
     sub
     sum_rows
+    sum
     transpose
     concat
     tsembd
